@@ -6,3 +6,6 @@ runs/ui_*/
 
 .pytest_cache/
 diag.py
+
+.pytest_cache/
+diag.py
