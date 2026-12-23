@@ -1,0 +1,24 @@
+{
+  "tokens": 188000,
+  "calls": 277,
+  "seconds": 0.3,
+  "max_tokens": 800000,
+  "max_seconds": 7200,
+  "by_task": {
+    "intake_questions": 645,
+    "requirements": 1122,
+    "cap_verify": 6476,
+    "tool_need": 1877,
+    "evalgen_answerable": 6702,
+    "evalgen_roundtrip": 4372,
+    "evalgen_ambiguous": 480,
+    "evalgen_multi": 3170,
+    "evalgen_oos": 367,
+    "judge": 61306,
+    "judge_pair": 5220,
+    "prompt_sections": 2165,
+    "agent": 93781,
+    "patch_section": 317
+  },
+  "wall_seconds": 0.2
+}

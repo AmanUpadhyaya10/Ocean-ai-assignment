@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+runs/_mock*/
+runs/ui_*/
+.venv/
+
+.pytest_cache/
+diag.py

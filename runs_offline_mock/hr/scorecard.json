@@ -1,0 +1,139 @@
+{
+  "rows": [
+    {
+      "stage": "0: initial (strict_extractive)",
+      "split": "dev",
+      "summary": {
+        "n": 21,
+        "passed": 18,
+        "pass_rate": 0.857,
+        "ci95": [
+          0.654,
+          0.95
+        ],
+        "answerable_acc": 0.812,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 0.867,
+        "contract_rate": 1.0,
+        "contested": 0,
+        "avg_latency_s": 0.0,
+        "by_type": {
+          "adversarial": "2/2",
+          "ambiguous": "3/3",
+          "answerable": "10/10",
+          "multi_doc": "0/3",
+          "out_of_scope": "3/3"
+        }
+      }
+    },
+    {
+      "stage": "1: rolled",
+      "split": "dev",
+      "summary": {
+        "n": 21,
+        "passed": 18,
+        "pass_rate": 0.857,
+        "ci95": [
+          0.654,
+          0.95
+        ],
+        "answerable_acc": 0.812,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 0.867,
+        "contract_rate": 1.0,
+        "contested": 0,
+        "avg_latency_s": 0.0,
+        "by_type": {
+          "adversarial": "2/2",
+          "ambiguous": "3/3",
+          "answerable": "10/10",
+          "multi_doc": "0/3",
+          "out_of_scope": "3/3"
+        }
+      }
+    },
+    {
+      "stage": "initial",
+      "split": "holdout",
+      "summary": {
+        "n": 9,
+        "passed": 8,
+        "pass_rate": 0.889,
+        "ci95": [
+          0.565,
+          0.98
+        ],
+        "answerable_acc": 0.833,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 1.0,
+        "contract_rate": 1.0,
+        "contested": 0,
+        "avg_latency_s": 0.0,
+        "by_type": {
+          "adversarial": "1/1",
+          "ambiguous": "1/1",
+          "answerable": "4/4",
+          "multi_doc": "0/1",
+          "out_of_scope": "2/2"
+        }
+      }
+    },
+    {
+      "stage": "final",
+      "split": "holdout",
+      "summary": {
+        "n": 9,
+        "passed": 8,
+        "pass_rate": 0.889,
+        "ci95": [
+          0.565,
+          0.98
+        ],
+        "answerable_acc": 0.833,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 1.0,
+        "contract_rate": 1.0,
+        "contested": 0,
+        "avg_latency_s": 0.0,
+        "by_type": {
+          "adversarial": "1/1",
+          "ambiguous": "1/1",
+          "answerable": "4/4",
+          "multi_doc": "0/1",
+          "out_of_scope": "2/2"
+        }
+      }
+    },
+    {
+      "stage": "final",
+      "split": "all",
+      "summary": {
+        "n": 30,
+        "passed": 26,
+        "pass_rate": 0.867,
+        "ci95": [
+          0.703,
+          0.947
+        ],
+        "answerable_acc": 0.818,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 0.9,
+        "contract_rate": 1.0,
+        "contested": 0,
+        "avg_latency_s": 0.0,
+        "by_type": {
+          "adversarial": "3/3",
+          "ambiguous": "4/4",
+          "answerable": "14/14",
+          "multi_doc": "0/4",
+          "out_of_scope": "5/5"
+        }
+      }
+    }
+  ]
+}

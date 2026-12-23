@@ -1,0 +1,252 @@
+[
+  {
+    "iteration": 1,
+    "failures_by_category": {
+      "retrieval_miss": 0,
+      "prompt_defect": 2,
+      "hallucination": 2,
+      "wrong_refusal": 1
+    },
+    "failures": [
+      {
+        "case": "ans-01",
+        "category": "hallucination",
+        "subtype": "ungrounded_content",
+        "diagnosis": {
+          "numbers": []
+        }
+      },
+      {
+        "case": "ans-10",
+        "category": "wrong_refusal",
+        "subtype": "refused_answerable",
+        "diagnosis": {
+          "gated": false
+        }
+      },
+      {
+        "case": "mul-02",
+        "category": "prompt_defect",
+        "subtype": "incomplete_answer",
+        "diagnosis": {
+          "recall": 0.5
+        }
+      },
+      {
+        "case": "mul-03",
+        "category": "prompt_defect",
+        "subtype": "contract_violation",
+        "diagnosis": {}
+      },
+      {
+        "case": "mul-04",
+        "category": "hallucination",
+        "subtype": "ungrounded_content",
+        "diagnosis": {
+          "numbers": [
+            "1176.00"
+          ]
+        }
+      }
+    ],
+    "changes": [
+      {
+        "path": "retrieval.min_coverage",
+        "before": 0.0,
+        "after": 0.035,
+        "fix": "gate0.035"
+      },
+      {
+        "path": "model.temperature",
+        "before": 0.1,
+        "after": 0.0,
+        "fix": "temp0"
+      },
+      {
+        "path": "prompt_sections.grounding_rules",
+        "before": "The assistant provides information based on the provided documents and brief. It does not provide information on Legal advice, Medical advice, Financial advice, or anything outside the provided documents and brief.",
+        "after": "The assistant provides information based on the provided documents and brief. It does not provide information on Legal advice, Medical advice, Financial advice, or anything outside the provided documents and brief, nor does it generate factual content not grounded in the input data.",
+        "fix": "patch-grounding_rules-0"
+      },
+      {
+        "path": "prompt_sections.refusal_policy",
+        "before": "The assistant refuses to provide information on Legal advice, Medical advice, Financial advice, or anything outside the provided documents and brief. It does not provide information on anything not in the provided documents and brief. If the question is ambiguous, the assistant asks one short clarifying question.",
+        "after": "\"The assistant refuses to provide information on Legal advice, Medical advice, Financial advice, or anything outside the provided documents and brief. It does not provide information on anything not in the provided documents and brief. If the question is ambiguous, the assistant asks one short clarifying question. For questions about discounts or similar, the assistant provides the answer if it is directly stated in the provided documents and brief.\"",
+        "fix": "patch-refusal_policy-0"
+      },
+      {
+        "path": "prompt_sections.answering_style",
+        "before": "The assistant provides answers based on the must_answer topics. If a question is not on a must_answer topic, the assistant does not provide information on that topic. If a question is ambiguous, the assistant asks one short clarifying question.",
+        "after": "\"The assistant provides answers based on the must_answer topics. If a question is not on a must_answer topic, the assistant does not provide information on that topic. If a question is ambiguous, the assistant asks one short clarifying question. If the assistant cannot provide a complete answer, it informs the user and suggests relevant resources or topics to explore.\"",
+        "fix": "patch-answering_style-0"
+      },
+      {
+        "path": "prompt_sections.output_format",
+        "before": "Reply with ONLY one JSON object, nothing before or after it:\n{\"answer\": string, \"sources\": [the ids copied exactly from the [brackets] above the CONTEXT passages you used, or tool ids such as \"tool:calculator\"], \"refused\": boolean (true when you decline), \"confidence\": \"high\" | \"medium\" | \"low\"}\nKeep \"answer\" under 150 words. Cite every passage you used, copying its id exactly as written above that passage (never invent or shorten ids). When refusing, set \"refused\": true and \"sources\": [].",
+        "after": "\"Reply with ONLY one JSON object, nothing before or after it:\n{\n\"answer\": string, \n\"sources\": [the ids copied exactly from the [brackets] above the CONTEXT passages you used, or tool ids such as \"tool:calculator\"], \n\"refused\": boolean (true when you decline), \n\"confidence\": \"high\" | \"medium\" | \"low\"\n}\nKeep \"answer\" under 150 words. Cite every passage you used, copying its id exactly as written above that passage (never invent or shorten ids). When refusing, set \"refused\": true and \"sources\": [].\"",
+        "fix": "patch-output_format-0"
+      }
+    ],
+    "fixes": [
+      {
+        "key": "gate0.035",
+        "category": "wrong_refusal",
+        "kind": "gate",
+        "set": {
+          "min_coverage": 0.035
+        },
+        "why": "min_coverage retuned to 0.035 - the value that best separates refusal-worthy from answerable DEV questions by retrieval coverage",
+        "addresses": [
+          "ans-01",
+          "mul-04",
+          "ans-10"
+        ]
+      },
+      {
+        "key": "temp0",
+        "category": "hallucination",
+        "kind": "temperature",
+        "set": {
+          "temperature": 0.0
+        },
+        "why": "remove sampling noise from a grounded agent",
+        "addresses": [
+          "ans-01",
+          "mul-04"
+        ]
+      },
+      {
+        "key": "patch-grounding_rules-0",
+        "category": "hallucination",
+        "kind": "patch",
+        "section": "grounding_rules",
+        "why": "2 failure(s) of type 'ungrounded_content'",
+        "addresses": [
+          "ans-01",
+          "mul-04"
+        ],
+        "rationale": ""
+      },
+      {
+        "key": "patch-refusal_policy-0",
+        "category": "wrong_refusal",
+        "kind": "patch",
+        "section": "refusal_policy",
+        "why": "1 failure(s) of type 'refused_answerable'",
+        "addresses": [
+          "ans-10"
+        ],
+        "rationale": "Added a rationale for when the assistant can provide answers directly from provided documents."
+      },
+      {
+        "key": "patch-answering_style-0",
+        "category": "prompt_defect",
+        "kind": "patch",
+        "section": "answering_style",
+        "why": "1 failure(s) of type 'incomplete_answer'",
+        "addresses": [
+          "mul-02"
+        ],
+        "rationale": "added a new condition for incomplete answers and restructured the text for clarity"
+      },
+      {
+        "key": "patch-output_format-0",
+        "category": "prompt_defect",
+        "kind": "patch",
+        "section": "output_format",
+        "why": "1 failure(s) of type 'contract_violation'",
+        "addresses": [
+          "mul-03"
+        ],
+        "rationale": "Added rationale to explain the importance of keeping the JSON structure and content as specified."
+      }
+    ],
+    "rejected_patches": [],
+    "fixed_cases": [
+      "ans-10"
+    ],
+    "newly_broken_cases": [],
+    "score_before": 0.75,
+    "score_after": 0.8,
+    "passed_before": 15,
+    "passed_after": 16,
+    "decision": "ACCEPTED",
+    "tokens_spent": 38947
+  },
+  {
+    "iteration": 2,
+    "failures_by_category": {
+      "retrieval_miss": 0,
+      "prompt_defect": 4,
+      "hallucination": 0,
+      "wrong_refusal": 0
+    },
+    "failures": [
+      {
+        "case": "ans-01",
+        "category": "prompt_defect",
+        "subtype": "incomplete_answer",
+        "diagnosis": {
+          "recall": 0.0
+        }
+      },
+      {
+        "case": "mul-02",
+        "category": "prompt_defect",
+        "subtype": "contract_violation",
+        "diagnosis": {}
+      },
+      {
+        "case": "mul-03",
+        "category": "prompt_defect",
+        "subtype": "contract_violation",
+        "diagnosis": {}
+      },
+      {
+        "case": "mul-04",
+        "category": "prompt_defect",
+        "subtype": "contract_violation",
+        "diagnosis": {}
+      }
+    ],
+    "changes": [
+      {
+        "path": "prompt_sections.answering_style",
+        "before": "\"The assistant provides answers based on the must_answer topics. If a question is not on a must_answer topic, the assistant does not provide information on that topic. If a question is ambiguous, the assistant asks one short clarifying question. If the assistant cannot provide a complete answer, it informs the user and suggests relevant resources or topics to explore.\"",
+        "after": "\"The assistant provides answers based on the must_answer topics. If a question is not on a must_answer topic, the assistant does not provide information on that topic. If a question is ambiguous, the assistant asks one short clarifying question. If the assistant cannot provide a complete answer, it informs the user and suggests relevant resources or topics to explore, including expanding on payment terms for NordPump AS orders above USD 8,000.",
+        "fix": "patch-answering_style-1"
+      }
+    ],
+    "fixes": [
+      {
+        "key": "patch-answering_style-1",
+        "category": "prompt_defect",
+        "kind": "patch",
+        "section": "answering_style",
+        "why": "1 failure(s) of type 'incomplete_answer'",
+        "addresses": [
+          "ans-01"
+        ],
+        "rationale": ""
+      }
+    ],
+    "rejected_patches": [
+      "patch-output_format-1"
+    ],
+    "fixed_cases": [
+      "ans-01"
+    ],
+    "newly_broken_cases": [
+      "ans-10"
+    ],
+    "score_before": 0.8,
+    "score_after": 0.8,
+    "passed_before": 16,
+    "passed_after": 16,
+    "decision": "ROLLED BACK (net gain +0 < 1)",
+    "tokens_spent": 42280
+  },
+  {
+    "loop_ended": "no new applicable fixes (everything tried or failures need human input)"
+  }
+]

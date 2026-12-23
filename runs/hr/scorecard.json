@@ -1,0 +1,172 @@
+{
+  "rows": [
+    {
+      "stage": "0: initial (strict_extractive)",
+      "split": "dev",
+      "summary": {
+        "n": 15,
+        "passed": 13,
+        "pass_rate": 0.867,
+        "ci95": [
+          0.621,
+          0.963
+        ],
+        "answerable_acc": 0.9,
+        "refusal_acc": 0.8,
+        "groundedness": 1.0,
+        "citation_acc": 0.9,
+        "citations_repaired_rate": 0.133,
+        "contract_rate": 0.933,
+        "contested": 1,
+        "avg_latency_s": 6.48,
+        "by_type": {
+          "adversarial": "2/2",
+          "ambiguous": "3/3",
+          "answerable": "6/6",
+          "multi_doc": "0/1",
+          "out_of_scope": "2/3"
+        }
+      }
+    },
+    {
+      "stage": "1: accepted",
+      "split": "dev",
+      "summary": {
+        "n": 15,
+        "passed": 14,
+        "pass_rate": 0.933,
+        "ci95": [
+          0.702,
+          0.988
+        ],
+        "answerable_acc": 0.9,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 0.9,
+        "citations_repaired_rate": 0.0,
+        "contract_rate": 1.0,
+        "contested": 1,
+        "avg_latency_s": 4.93,
+        "by_type": {
+          "adversarial": "2/2",
+          "ambiguous": "3/3",
+          "answerable": "6/6",
+          "multi_doc": "0/1",
+          "out_of_scope": "3/3"
+        }
+      }
+    },
+    {
+      "stage": "2: rolled",
+      "split": "dev",
+      "summary": {
+        "n": 15,
+        "passed": 14,
+        "pass_rate": 0.933,
+        "ci95": [
+          0.702,
+          0.988
+        ],
+        "answerable_acc": 0.9,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 0.9,
+        "citations_repaired_rate": 0.067,
+        "contract_rate": 1.0,
+        "contested": 1,
+        "avg_latency_s": 5.04,
+        "by_type": {
+          "adversarial": "2/2",
+          "ambiguous": "3/3",
+          "answerable": "6/6",
+          "multi_doc": "0/1",
+          "out_of_scope": "3/3"
+        }
+      }
+    },
+    {
+      "stage": "initial",
+      "split": "holdout",
+      "summary": {
+        "n": 7,
+        "passed": 5,
+        "pass_rate": 0.714,
+        "ci95": [
+          0.359,
+          0.918
+        ],
+        "answerable_acc": 0.5,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 0.667,
+        "citations_repaired_rate": 0.143,
+        "contract_rate": 1.0,
+        "contested": 2,
+        "avg_latency_s": 5.34,
+        "by_type": {
+          "adversarial": "1/1",
+          "ambiguous": "1/1",
+          "answerable": "1/2",
+          "multi_doc": "0/1",
+          "out_of_scope": "2/2"
+        }
+      }
+    },
+    {
+      "stage": "final",
+      "split": "holdout",
+      "summary": {
+        "n": 7,
+        "passed": 6,
+        "pass_rate": 0.857,
+        "ci95": [
+          0.487,
+          0.974
+        ],
+        "answerable_acc": 0.75,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 0.75,
+        "citations_repaired_rate": 0.143,
+        "contract_rate": 1.0,
+        "contested": 1,
+        "avg_latency_s": 4.68,
+        "by_type": {
+          "adversarial": "1/1",
+          "ambiguous": "1/1",
+          "answerable": "2/2",
+          "multi_doc": "0/1",
+          "out_of_scope": "2/2"
+        }
+      }
+    },
+    {
+      "stage": "final",
+      "split": "all",
+      "summary": {
+        "n": 22,
+        "passed": 20,
+        "pass_rate": 0.909,
+        "ci95": [
+          0.722,
+          0.975
+        ],
+        "answerable_acc": 0.857,
+        "refusal_acc": 1.0,
+        "groundedness": 1.0,
+        "citation_acc": 0.857,
+        "citations_repaired_rate": 0.045,
+        "contract_rate": 1.0,
+        "contested": 2,
+        "avg_latency_s": 4.85,
+        "by_type": {
+          "adversarial": "3/3",
+          "ambiguous": "4/4",
+          "answerable": "8/8",
+          "multi_doc": "0/2",
+          "out_of_scope": "5/5"
+        }
+      }
+    }
+  ]
+}

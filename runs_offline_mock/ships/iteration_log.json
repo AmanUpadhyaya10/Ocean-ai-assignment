@@ -1,0 +1,54 @@
+[
+  {
+    "iteration": 1,
+    "failures_by_category": {
+      "retrieval_miss": 0,
+      "prompt_defect": 1,
+      "hallucination": 0,
+      "wrong_refusal": 0
+    },
+    "failures": [
+      {
+        "case": "mul-03",
+        "category": "prompt_defect",
+        "subtype": "incomplete_answer",
+        "diagnosis": {
+          "recall": 0.33
+        }
+      }
+    ],
+    "changes": [
+      {
+        "path": "prompt_sections.answering_style",
+        "before": "State every figure and condition given in the context.",
+        "after": "State every figure and condition given in the context. Include every figure and condition from the CONTEXT.",
+        "fix": "patch-answering_style-0"
+      }
+    ],
+    "fixes": [
+      {
+        "key": "patch-answering_style-0",
+        "category": "prompt_defect",
+        "kind": "patch",
+        "section": "answering_style",
+        "why": "1 failure(s) of type 'incomplete_answer'",
+        "addresses": [
+          "mul-03"
+        ],
+        "rationale": "mock patch"
+      }
+    ],
+    "rejected_patches": [],
+    "fixed_cases": [],
+    "newly_broken_cases": [],
+    "score_before": 0.952,
+    "score_after": 0.952,
+    "passed_before": 20,
+    "passed_after": 20,
+    "decision": "ROLLED BACK (net gain +0 < 1)",
+    "tokens_spent": 30994
+  },
+  {
+    "loop_ended": "no new applicable fixes (everything tried or failures need human input)"
+  }
+]

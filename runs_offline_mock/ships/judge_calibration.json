@@ -1,0 +1,192 @@
+{
+  "items": 16,
+  "accuracy": 1.0,
+  "by_kind": {
+    "gold": 1.0,
+    "padded_gold": 1.0,
+    "corrupted": 1.0,
+    "fabricated": 1.0
+  },
+  "verbosity_gap": 0.0,
+  "order_consistent_pairwise": 1.0,
+  "reliable": true,
+  "self_preference_mitigated": false,
+  "detail": [
+    {
+      "case": "ans-01",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "mock judge"
+      }
+    }
+  ]
+}

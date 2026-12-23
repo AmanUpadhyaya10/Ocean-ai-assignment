@@ -1,0 +1,25 @@
+{
+  "tokens": 320558,
+  "calls": 531,
+  "seconds": 3425.5,
+  "max_tokens": 800000,
+  "max_seconds": 7200,
+  "by_task": {
+    "intake_questions": 695,
+    "requirements": 1244,
+    "cap_verify": 14602,
+    "tool_need": 1556,
+    "evalgen_answerable": 51829,
+    "evalgen_roundtrip": 17148,
+    "evalgen_ambiguous": 527,
+    "evalgen_multi": 4435,
+    "evalgen_oos": 398,
+    "evalgen_oos_check": 550,
+    "judge": 81539,
+    "judge_pair": 4680,
+    "prompt_sections": 2105,
+    "agent": 136466,
+    "patch_section": 2784
+  },
+  "wall_seconds": 3278.7
+}

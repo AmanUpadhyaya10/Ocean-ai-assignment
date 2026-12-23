@@ -1,0 +1,27 @@
+{
+  "winner": "strict_extractive",
+  "tiebreak": "none (clear winner)",
+  "candidates": [
+    {
+      "style": "strict_extractive",
+      "passed": 15,
+      "n": 20,
+      "refusal_acc": 1.0,
+      "prompt_words": 463
+    },
+    {
+      "style": "verify_then_answer",
+      "passed": 14,
+      "n": 20,
+      "refusal_acc": 0.8,
+      "prompt_words": 401
+    },
+    {
+      "style": "helpful_concise",
+      "passed": 13,
+      "n": 20,
+      "refusal_acc": 0.6,
+      "prompt_words": 465
+    }
+  ]
+}

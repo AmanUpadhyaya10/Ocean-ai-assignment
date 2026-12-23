@@ -1,0 +1,43 @@
+{
+  "brief": "I need an assistant that answers HR policy questions for shore staff: annual and sick leave, code of conduct, and travel expense rules. It should also advise staff on payroll tax filing and deductions.",
+  "title": "I need an assistant that answers HR",
+  "scope": "I need an assistant that answers HR policy questions for shore staff: annual and sick leave, code of conduct, and travel expense rules. It should also advise staff on payroll tax filing and deductions.",
+  "audience": "the end users described in the brief",
+  "tone": "professional, concise",
+  "language": "English",
+  "must_answer_topics": [
+    "annual and sick leave",
+    "code of conduct",
+    "travel expense rules"
+  ],
+  "must_refuse_topics": [
+    "legal advice",
+    "anything not covered by the documents",
+    "advise staff on payroll tax filing and deductions (not covered by the knowledge base - refuse and explain)"
+  ],
+  "required_capabilities": [
+    "annual and sick leave",
+    "code of conduct",
+    "travel expense rules"
+  ],
+  "assumptions": [
+    "Requester unavailable: defaults assumed."
+  ],
+  "interview": [
+    {
+      "q": "Who exactly will use this assistant and how technical are they?",
+      "a": "UNANSWERED"
+    },
+    {
+      "q": "Should every answer cite the source document?",
+      "a": "UNANSWERED"
+    },
+    {
+      "q": "Which topics must it always refuse or escalate to a human?",
+      "a": "UNANSWERED"
+    }
+  ],
+  "descoped": [
+    "advise staff on payroll tax filing and deductions  (documents contain no support)"
+  ]
+}

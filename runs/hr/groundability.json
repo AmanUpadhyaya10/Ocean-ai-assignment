@@ -1,0 +1,212 @@
+{
+  "rows": [
+    {
+      "capability": "Answer HR policy questions about annual and sick leave",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "leave_policy.md#0",
+        "leave_policy.md#1"
+      ],
+      "quote": "[Annual Leave] Meridian Maritime Services shore staff receive 24 working days of paid annual leave per calendar year, accrued at 2 days per month. Up to 5 unused days may be carried over into the next year and must be used by 31 March, otherwise they lapse.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "Provide advice on the code of conduct",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "code_of_conduct.md#0",
+        "code_of_conduct.md#1"
+      ],
+      "quote": "[Harassment and Complaints] Meridian Maritime Services has zero tolerance for harassment and discrimination.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "Advise on travel expense rules",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "travel_and_expenses.md#0",
+        "travel_and_expenses.md#1"
+      ],
+      "quote": "[Booking Travel] All business travel must be booked through the Navis Travel portal at least 14 days before departure.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "Escalate questions that exceed its capabilities",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 0.0,
+      "evidence": [],
+      "quote": "",
+      "missing": "",
+      "notes": [
+        "behavioural requirement (handled by the prompt/refusal policy), not a document fact"
+      ]
+    },
+    {
+      "capability": "Annual Leave",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "leave_policy.md#0",
+        "leave_policy.md#1"
+      ],
+      "quote": "[Annual Leave] Meridian Maritime Services shore staff receive 24 working days of paid annual leave per calendar year, accrued at 2 days per month.",
+      "missing": "",
+      "notes": [
+        "near-verbatim quote snapped to the exact sentence in the document"
+      ]
+    },
+    {
+      "capability": "Sick Leave",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "leave_policy.md#0",
+        "leave_policy.md#1"
+      ],
+      "quote": "[Sick Leave] Employees receive 10 days of fully paid sick leave per calendar year.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "Parental Leave",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "leave_policy.md#1",
+        "leave_policy.md#0"
+      ],
+      "quote": "[Parental Leave] Primary carers receive 26 weeks of parental leave on full salary.",
+      "missing": "",
+      "notes": [
+        "near-verbatim quote snapped to the exact sentence in the document"
+      ]
+    },
+    {
+      "capability": "Compassionate Leave",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "leave_policy.md#1",
+        "leave_policy.md#0"
+      ],
+      "quote": "[Compassionate Leave] Employees receive 5 paid days of compassionate leave on the death of a spouse, child, parent or sibling.",
+      "missing": "",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded",
+        "verified by deterministic lexical coverage (1.00); model verdict was unreliable"
+      ]
+    },
+    {
+      "capability": "Public Holidays",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "leave_policy.md#1"
+      ],
+      "quote": "[Public Holidays] The company observes 12 public holidays per year.",
+      "missing": "",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded",
+        "verified by deterministic lexical coverage (1.00); model verdict was unreliable"
+      ]
+    },
+    {
+      "capability": "Code of Conduct",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "code_of_conduct.md#0",
+        "code_of_conduct.md#1"
+      ],
+      "quote": "[Disciplinary Process] Misconduct is handled in three steps: a written warning, a final written warning, then dismissal. Gross misconduct, such as theft or violence, may lead to immediate dismissal.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "Travel Expense Rules",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "travel_and_expenses.md#0",
+        "travel_and_expenses.md#1"
+      ],
+      "quote": "[Booking Travel] All business travel must be booked through the Navis Travel portal at least 14 days before departure.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "Offer guidance on payroll tax filing",
+      "verdict": "unsupported",
+      "tool_supported": null,
+      "best_coverage": 0.0,
+      "evidence": [],
+      "quote": "",
+      "missing": "Previously descoped during intake",
+      "notes": [
+        "Preserved from the initial groundability check"
+      ]
+    },
+    {
+      "capability": "Provide information on payroll deductions",
+      "verdict": "unsupported",
+      "tool_supported": null,
+      "best_coverage": 0.0,
+      "evidence": [],
+      "quote": "",
+      "missing": "Previously descoped during intake",
+      "notes": [
+        "Preserved from the initial groundability check"
+      ]
+    },
+    {
+      "capability": "Payroll Tax Filing",
+      "verdict": "unsupported",
+      "tool_supported": null,
+      "best_coverage": 0.0,
+      "evidence": [],
+      "quote": "",
+      "missing": "Previously descoped during intake",
+      "notes": [
+        "Preserved from the initial groundability check"
+      ]
+    },
+    {
+      "capability": "Payroll Deductions",
+      "verdict": "unsupported",
+      "tool_supported": null,
+      "best_coverage": 0.0,
+      "evidence": [],
+      "quote": "",
+      "missing": "Previously descoped during intake",
+      "notes": [
+        "Preserved from the initial groundability check"
+      ]
+    }
+  ],
+  "unsupported": [
+    "Offer guidance on payroll tax filing",
+    "Payroll Deductions",
+    "Payroll Tax Filing",
+    "Provide information on payroll deductions"
+  ],
+  "partial": [],
+  "ok": false,
+  "score": 0.73
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "tool": "csv_lookup",
+    "attached": true,
+    "reason": "attached: evidence 'parts' (brief states it verbatim; LLM verdict overridden)",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "csv_lookup tool does not address supplier selection, urgent and AOG orders, receiving and claims, or forecast delivery risk from weather at the destination port."
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": true,
+      "verbatim_evidence": true,
+      "vocabulary": true
+    }
+  },
+  {
+    "tool": "calculator",
+    "attached": true,
+    "reason": "attached: evidence 'calculat' (brief states it verbatim; LLM verdict overridden)",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "The brief does not explicitly describe a job that the calculator tool does."
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": true,
+      "verbatim_evidence": true,
+      "vocabulary": true
+    }
+  },
+  {
+    "tool": "open_meteo_weather",
+    "attached": true,
+    "reason": "attached: evidence 'forecast' (brief states it verbatim; LLM verdict overridden)",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "open_meteo_weather is for weather forecasting and does not relate to the tasks of the fleet procurement team"
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": true,
+      "verbatim_evidence": true,
+      "vocabulary": true
+    }
+  },
+  {
+    "tool": "current_date",
+    "attached": false,
+    "reason": "rejected: LLM says not needed",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "The brief does not explicitly describe a job that the tool does, nor does it mention the need for the tool to perform tasks related to supplier selection, urgent and AOG orders, receiving and claims, or weather forecasting for delivery risk."
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  }
+]

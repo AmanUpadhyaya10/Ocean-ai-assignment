@@ -1,0 +1,66 @@
+[
+  {
+    "tool": "csv_lookup",
+    "attached": false,
+    "reason": "rejected: no non-empty CSV table in the knowledge folder",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "csv_lookup is for CSV table lookups and does not relate to HR policy questions"
+    },
+    "gates": {
+      "precondition": false,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  },
+  {
+    "tool": "calculator",
+    "attached": false,
+    "reason": "rejected: LLM says not needed",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "The brief does not mention any specific job that the tool does, focusing instead on the assistant's responsibilities and the required capabilities."
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  },
+  {
+    "tool": "open_meteo_weather",
+    "attached": false,
+    "reason": "rejected: LLM says not needed",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "open_meteo_weather is for weather forecasting and does not relate to HR policy questions or payroll tax filing and deductions"
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  },
+  {
+    "tool": "current_date",
+    "attached": false,
+    "reason": "rejected: LLM says not needed",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "The brief does not explicitly describe a job that the tool does related to HR policy questions, code of conduct, and travel expense rules."
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  }
+]

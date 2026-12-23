@@ -1,0 +1,80 @@
+{
+  "rows": [
+    {
+      "capability": "compares supplier lead times",
+      "verdict": "partial",
+      "tool_supported": null,
+      "best_coverage": 0.02,
+      "evidence": [
+        "catalogue.csv#5",
+        "catalogue.csv#6",
+        "catalogue.csv#8"
+      ],
+      "quote": "part_no: MP-2001; description: Centrifugal pump impeller 250mm; category: Pumps; vessel_class: Handysize; supplier: NordPump AS; unit_price_usd: 958.00; lead_time_days: 21; min_order_qty: 1; stock_status: In stock",
+      "missing": "terms not found in excerpts",
+      "notes": []
+    },
+    {
+      "capability": "payment terms and warranty",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "supplier_terms_nordpump_pacific.pdf#0",
+        "supplier_terms_helix.pdf#0"
+      ],
+      "quote": "No early-payment discount is offered.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "calculates order totals including volume discounts and freight",
+      "verdict": "unsupported",
+      "tool_supported": "calculator",
+      "best_coverage": 0.39,
+      "evidence": [
+        "supplier_terms_helix.pdf#0",
+        "supplier_terms_nordpump_pacific.pdf#0",
+        "procurement_policy.md#0"
+      ],
+      "quote": "",
+      "missing": "terms not found in excerpts",
+      "notes": []
+    },
+    {
+      "capability": "forecast delivery risk from the weather at the destination port",
+      "verdict": "unsupported",
+      "tool_supported": "open_meteo_weather",
+      "best_coverage": 0.22,
+      "evidence": [
+        "procurement_policy.md#1",
+        "supplier_terms_helix.pdf#0",
+        "supplier_terms_nordpump_pacific.pdf#0"
+      ],
+      "quote": "",
+      "missing": "terms not found in excerpts",
+      "notes": []
+    },
+    {
+      "capability": "explain the company approval limits",
+      "verdict": "partial",
+      "tool_supported": null,
+      "best_coverage": 0.36,
+      "evidence": [
+        "procurement_policy.md#0",
+        "catalogue.csv#7",
+        "catalogue.csv#18"
+      ],
+      "quote": "Orders must never be split to stay under an approval limit.",
+      "missing": "terms not found in excerpts",
+      "notes": []
+    }
+  ],
+  "unsupported": [],
+  "partial": [
+    "compares supplier lead times",
+    "explain the company approval limits"
+  ],
+  "ok": true,
+  "score": 0.6
+}

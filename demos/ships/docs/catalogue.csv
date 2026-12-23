@@ -1,0 +1,25 @@
+part_no,description,category,vessel_class,supplier,unit_price_usd,lead_time_days,min_order_qty,stock_status
+MP-1001,Fuel injector nozzle 6-hole,Engine,Handysize,Helix Marine Supply,412.50,14,2,In stock
+MP-1002,Cylinder liner 340mm,Engine,Handysize,Helix Marine Supply,2890.00,35,1,Made to order
+MP-1003,Turbocharger gasket set,Engine,Panamax,Helix Marine Supply,186.00,10,5,In stock
+MP-1004,Piston ring set 380mm,Engine,Panamax,Helix Marine Supply,1240.00,28,1,Limited stock
+MP-1005,Exhaust valve spindle,Engine,Capesize,Helix Marine Supply,3675.00,42,1,Made to order
+MP-2001,Centrifugal pump impeller 250mm,Pumps,Handysize,NordPump AS,958.00,21,1,In stock
+MP-2002,Ballast pump mechanical seal,Pumps,Panamax,NordPump AS,342.75,12,2,In stock
+MP-2003,Bilge pump motor 7.5kW,Pumps,Handysize,NordPump AS,2210.00,30,1,Limited stock
+MP-2004,Fire pump shaft sleeve,Pumps,Capesize,NordPump AS,615.00,18,2,In stock
+MP-2005,Cooling water pump bearing kit,Pumps,Panamax,NordPump AS,274.40,9,4,In stock
+MP-2006,Fuel transfer pump rotor,Pumps,Handysize,NordPump AS,1480.00,26,1,Made to order
+MP-3001,Butterfly valve DN200,Valves,Panamax,Pacific Valve Co,1325.00,24,1,In stock
+MP-3002,Check valve DN100,Valves,Handysize,Pacific Valve Co,468.00,15,2,In stock
+MP-3003,Globe valve DN50 bronze,Valves,Handysize,Pacific Valve Co,212.60,11,4,In stock
+MP-3004,Ballast valve actuator,Valves,Capesize,Pacific Valve Co,4980.00,48,1,Made to order
+MP-3005,Safety relief valve 16 bar,Valves,Panamax,Pacific Valve Co,735.00,20,2,Limited stock
+MP-3006,Ball valve DN80 stainless,Valves,Capesize,Pacific Valve Co,390.00,13,3,In stock
+MP-4001,Alternator carbon brush set,Electrical,Handysize,Helix Marine Supply,64.90,7,10,In stock
+MP-4002,Generator AVR board,Electrical,Panamax,Helix Marine Supply,1895.00,32,1,Limited stock
+MP-4003,Navigation light LED 225 degree,Electrical,Capesize,Helix Marine Supply,138.00,8,6,In stock
+MP-5001,Purifier bowl disc stack,Separators,Handysize,NordPump AS,3120.00,38,1,Made to order
+MP-5002,Separator O-ring kit,Separators,Panamax,NordPump AS,92.30,6,10,In stock
+MP-5003,Oily water separator filter element,Separators,Capesize,Pacific Valve Co,415.00,16,4,In stock
+MP-5004,Lube oil purifier gasket,Separators,Handysize,Helix Marine Supply,48.75,5,10,In stock

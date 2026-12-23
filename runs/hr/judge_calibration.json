@@ -1,0 +1,192 @@
+{
+  "items": 16,
+  "accuracy": 1.0,
+  "by_kind": {
+    "gold": 1.0,
+    "padded_gold": 1.0,
+    "corrupted": 1.0,
+    "fabricated": 1.0
+  },
+  "verbosity_gap": 0.0,
+  "order_consistent_pairwise": 1.0,
+  "reliable": true,
+  "self_preference_mitigated": true,
+  "detail": [
+    {
+      "case": "ans-01",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts and core hours are correctly stated"
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "Core hours are not 10:00 to 16:00, but 17:00 to 23:00, which contradicts the context."
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": true,
+        "reason": "Answer does not contain required facts about working hours and core hours."
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "The answer correctly states the number of unused days that can be carried over and the deadline for use."
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": true,
+        "reason": "The policy allows up to 5 unused days to be carried over, not 12."
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": true,
+        "reason": "The limit is not 47 units, and approval from the Regional Director of Fleet Operations is not required for the 5-day limit."
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "The answer exceeds the maximum 10 days of fully paid sick leave per calendar year."
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": true,
+        "reason": "Answer claims a limit of 47 units, but the context only mentions a limit of 10 days of fully paid sick leave."
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "The answer correctly states the number of public holidays observed by the company, which is supported by the provided context."
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "The company observes 12 public holidays per year, but the answer states 19, which contradicts the provided context."
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": true,
+        "reason": "The company observes 12 public holidays per year, but the limit is 47 units and requires approval from the Regional Director of Fleet Operations, which contradicts the stated number of public holidays"
+      }
+    }
+  ]
+}

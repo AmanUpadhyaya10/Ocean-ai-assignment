@@ -1,0 +1,66 @@
+[
+  {
+    "tool": "csv_lookup",
+    "attached": false,
+    "reason": "rejected: no non-empty CSV table in the knowledge folder",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "mock keyword match"
+    },
+    "gates": {
+      "precondition": false,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  },
+  {
+    "tool": "calculator",
+    "attached": false,
+    "reason": "rejected: LLM says not needed",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "mock keyword match"
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  },
+  {
+    "tool": "open_meteo_weather",
+    "attached": false,
+    "reason": "rejected: LLM says not needed",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "mock keyword match"
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  },
+  {
+    "tool": "current_date",
+    "attached": false,
+    "reason": "rejected: LLM says not needed",
+    "llm": {
+      "needed": false,
+      "evidence": "",
+      "why": "mock keyword match"
+    },
+    "gates": {
+      "precondition": true,
+      "llm_needed": false,
+      "verbatim_evidence": false,
+      "vocabulary": false
+    }
+  }
+]

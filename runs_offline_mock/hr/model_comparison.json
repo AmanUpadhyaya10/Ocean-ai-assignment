@@ -1,0 +1,21 @@
+{
+  "rows": [
+    {
+      "model": "mock",
+      "n": 8,
+      "passed": 8,
+      "pass_rate": 1.0,
+      "ci95": [
+        0.676,
+        1
+      ],
+      "answerable_acc": 1.0,
+      "refusal_acc": 1.0,
+      "contract_rate": 1.0,
+      "citation_acc": 1.0,
+      "avg_latency_s": 0.0,
+      "tokens": 5972
+    }
+  ],
+  "skipped": []
+}

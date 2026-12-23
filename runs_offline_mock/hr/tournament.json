@@ -1,0 +1,27 @@
+{
+  "winner": "strict_extractive",
+  "tiebreak": "3 candidates tied on dev score and refusal accuracy; head-to-head pairwise judging (both orders) on disagreeing cases; pairwise wins {'strict_extractive': 0, 'helpful_concise': 0, 'verify_then_answer': 0}",
+  "candidates": [
+    {
+      "style": "strict_extractive",
+      "passed": 18,
+      "n": 21,
+      "refusal_acc": 1.0,
+      "prompt_words": 181
+    },
+    {
+      "style": "helpful_concise",
+      "passed": 18,
+      "n": 21,
+      "refusal_acc": 1.0,
+      "prompt_words": 183
+    },
+    {
+      "style": "verify_then_answer",
+      "passed": 18,
+      "n": 21,
+      "refusal_acc": 1.0,
+      "prompt_words": 183
+    }
+  ]
+}

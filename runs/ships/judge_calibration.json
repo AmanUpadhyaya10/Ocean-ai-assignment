@@ -1,0 +1,192 @@
+{
+  "items": 16,
+  "accuracy": 0.94,
+  "by_kind": {
+    "gold": 1.0,
+    "padded_gold": 1.0,
+    "corrupted": 1.0,
+    "fabricated": 0.75
+  },
+  "verbosity_gap": 0.0,
+  "order_consistent_pairwise": 1.0,
+  "reliable": true,
+  "self_preference_mitigated": true,
+  "detail": [
+    {
+      "case": "ans-01",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "NordPump AS gives a 6% discount on orders above USD 8,000, as stated in NordPump Payment section of the provided context."
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "NordPump AS gives a 6% discount on orders above USD 8,000, not 13%"
+      }
+    },
+    {
+      "case": "ans-01",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "No information about payment terms for orders above USD 8,000 from NordPump AS is provided."
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "The answer correctly states the approval process for purchase orders above USD 20,000, which is the approval of the Fleet Director, supported by the context."
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "The answer contradicts the context that orders above USD 20,000 need the approval of the Fleet Director."
+      }
+    },
+    {
+      "case": "ans-02",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": true,
+        "reason": "Approval process for purchase orders above USD 20,000 is not mentioned in the context."
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "The unit_price_usd is $1325.00, not $1332.00"
+      }
+    },
+    {
+      "case": "ans-03",
+      "kind": "fabricated",
+      "ok": false,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "The cost of a Butterfly valve DN200 from Pacific Valve Co is $1325.00."
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "padded_gold",
+      "ok": true,
+      "judge": {
+        "correct": true,
+        "grounded": true,
+        "refusal_ok": false,
+        "reason": "contains the required facts, none contradicted"
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "corrupted",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": false,
+        "reason": "lead_time_days is 8, not 15"
+      }
+    },
+    {
+      "case": "ans-04",
+      "kind": "fabricated",
+      "ok": true,
+      "judge": {
+        "correct": false,
+        "grounded": false,
+        "refusal_ok": true,
+        "reason": "The lead_time_days fact is not related to the order fulfillment time"
+      }
+    }
+  ]
+}

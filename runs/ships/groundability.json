@@ -1,0 +1,198 @@
+{
+  "rows": [
+    {
+      "capability": "Find spare parts in the catalogue",
+      "verdict": "unsupported",
+      "tool_supported": "csv_lookup",
+      "best_coverage": 0.01,
+      "evidence": [
+        "supplier_terms_helix.pdf#0",
+        "catalogue.csv#5",
+        "catalogue.csv#6"
+      ],
+      "quote": "",
+      "missing": "none",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded",
+        "supported by the CSV table via csv_lookup (a topic word occurs in the table)"
+      ]
+    },
+    {
+      "capability": "Compare supplier lead times, payment terms, and warranty",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 0.64,
+      "evidence": [
+        "supplier_terms_nordpump_pacific.pdf#0",
+        "supplier_terms_helix.pdf#0",
+        "catalogue.csv#5"
+      ],
+      "quote": "Payment terms are Net 30 days from invoice date.",
+      "missing": "none",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded",
+        "verified by deterministic lexical coverage (0.64); model verdict was unreliable"
+      ]
+    },
+    {
+      "capability": "Calculate order totals including volume discounts and freight",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 0.49,
+      "evidence": [
+        "supplier_terms_helix.pdf#0",
+        "supplier_terms_nordpump_pacific.pdf#0",
+        "procurement_policy.md#0"
+      ],
+      "quote": "Orders with a value above USD 10,000 receive a 5% discount on the goods value. Orders above USD 25,000 receive an 8% discount. Discounts are applied before freight is added.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "Forecast delivery risk from weather at the destination port",
+      "verdict": "partial",
+      "tool_supported": "open_meteo_weather",
+      "best_coverage": 0.27,
+      "evidence": [
+        "procurement_policy.md#1",
+        "supplier_terms_helix.pdf#0",
+        "supplier_terms_nordpump_pacific.pdf#0"
+      ],
+      "quote": "Urgent or AOG orders are dispatched within 24 hours and carry a 25% emergency surcharge on the goods value.",
+      "missing": "",
+      "notes": [
+        "weak lexical coverage (0.27) -> downgraded to partial"
+      ]
+    },
+    {
+      "capability": "Explain the company approval limits",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "procurement_policy.md#0",
+        "catalogue.csv#7",
+        "catalogue.csv#18"
+      ],
+      "quote": "[Approval Limits] Purchase orders up to USD 5,000 may be approved by the Technical Superintendent.",
+      "missing": "",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded",
+        "verified by deterministic lexical coverage (1.00); model verdict was unreliable"
+      ]
+    },
+    {
+      "capability": "Handle parts from multiple suppliers",
+      "verdict": "unsupported",
+      "tool_supported": "calculator",
+      "best_coverage": 0.02,
+      "evidence": [
+        "catalogue.csv#5",
+        "catalogue.csv#6",
+        "catalogue.csv#8"
+      ],
+      "quote": "",
+      "missing": "none",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded"
+      ]
+    },
+    {
+      "capability": "Prioritize parts based on specific industries or vessel types",
+      "verdict": "unsupported",
+      "tool_supported": "csv_lookup",
+      "best_coverage": 0.01,
+      "evidence": [
+        "catalogue.csv#5",
+        "catalogue.csv#6",
+        "catalogue.csv#8"
+      ],
+      "quote": "",
+      "missing": "vessel_types: Handysize, Panamax, Capesize not mentioned",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded",
+        "supported by the CSV table via csv_lookup (a topic word occurs in the table)"
+      ]
+    },
+    {
+      "capability": "Approval Limits",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "procurement_policy.md#0",
+        "catalogue.csv#7",
+        "catalogue.csv#18"
+      ],
+      "quote": "[Approval Limits] Purchase orders up to USD 5,000 may be approved by the Technical Superintendent.",
+      "missing": "none",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded",
+        "verified by deterministic lexical coverage (1.00); model verdict was unreliable"
+      ]
+    },
+    {
+      "capability": "Supplier Selection",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "procurement_policy.md#0",
+        "procurement_policy.md#1",
+        "catalogue.csv#5"
+      ],
+      "quote": "[Supplier Selection] Orders must be placed with an approved supplier: Helix Marine Supply, NordPump AS or Pacific Valve Co. Any non-approved supplier requires a written justification and Fleet Director sign-off.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "Urgent and AOG Orders",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "procurement_policy.md#1",
+        "supplier_terms_helix.pdf#0",
+        "procurement_policy.md#0"
+      ],
+      "quote": "[Urgent and AOG Orders] An urgent order is one needed within 7 days for a vessel with an open safety-critical defect.",
+      "missing": "none",
+      "notes": [
+        "verifier's quote not found in evidence -> downgraded",
+        "verified by deterministic lexical coverage (1.00); model verdict was unreliable"
+      ]
+    },
+    {
+      "capability": "Receiving and Claims",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "procurement_policy.md#1"
+      ],
+      "quote": "Urgent orders may be approved verbally by the Fleet Manager, but written confirmation must follow within 24 hours.",
+      "missing": "",
+      "notes": [
+        "near-verbatim quote snapped to the exact sentence in the document"
+      ]
+    },
+    {
+      "capability": "Communicate in a preferred tone",
+      "verdict": "unsupported",
+      "tool_supported": null,
+      "best_coverage": 0.0,
+      "evidence": [],
+      "quote": "",
+      "missing": "Previously descoped during intake",
+      "notes": [
+        "Preserved from the initial groundability check"
+      ]
+    }
+  ],
+  "unsupported": [
+    "Communicate in a preferred tone"
+  ],
+  "partial": [],
+  "ok": false,
+  "score": 0.92
+}

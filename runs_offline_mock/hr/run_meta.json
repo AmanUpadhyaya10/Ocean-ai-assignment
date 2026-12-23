@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-18 12:49:34",
+  "agent_model": "mock",
+  "judge_model": "mock",
+  "backend": "mock",
+  "n_cases": 30,
+  "max_iters": 3,
+  "candidates": 3,
+  "brief": "I need an assistant that answers HR policy questions for shore staff: annual and sick leave, code of conduct, and travel expense rules. It should also advise staff on payroll tax filing and deductions."
+}

@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "capability": "annual and sick leave",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "leave_policy.md#0",
+        "leave_policy.md#1"
+      ],
+      "quote": "Meridian Maritime Services shore staff receive 24 working days of paid annual leave per calendar year, accrued at 2 days per month.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "code of conduct",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 1.0,
+      "evidence": [
+        "code_of_conduct.md#0",
+        "code_of_conduct.md#1"
+      ],
+      "quote": "The standard working week is 40 hours.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "travel expense rules",
+      "verdict": "supported",
+      "tool_supported": null,
+      "best_coverage": 0.49,
+      "evidence": [
+        "travel_and_expenses.md#0",
+        "travel_and_expenses.md#1"
+      ],
+      "quote": "[Claiming Expenses] Expense claims must be submitted within 30 days of the end of the trip.",
+      "missing": "",
+      "notes": []
+    },
+    {
+      "capability": "advise staff on payroll tax filing and deductions",
+      "verdict": "unsupported",
+      "tool_supported": null,
+      "best_coverage": 0.0,
+      "evidence": [],
+      "quote": "",
+      "missing": "Previously descoped during intake",
+      "notes": [
+        "Preserved from the initial groundability check"
+      ]
+    }
+  ],
+  "unsupported": [
+    "advise staff on payroll tax filing and deductions"
+  ],
+  "partial": [],
+  "ok": false,
+  "score": 0.75
+}

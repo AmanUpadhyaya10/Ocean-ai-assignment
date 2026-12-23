@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-23 07:56:05",
+  "agent_model": "qwen2.5:3b-instruct",
+  "judge_model": "qwen2.5:3b-instruct",
+  "backend": "ollama",
+  "n_cases": 30,
+  "max_iters": 3,
+  "candidates": 3,
+  "brief": "I need an assistant that answers HR policy questions for shore staff: annual and sick leave, code of conduct, and travel expense rules. It should also advise staff on payroll tax filing and deductions."
+}

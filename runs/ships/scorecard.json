@@ -1,0 +1,172 @@
+{
+  "rows": [
+    {
+      "stage": "0: initial (strict_extractive)",
+      "split": "dev",
+      "summary": {
+        "n": 20,
+        "passed": 15,
+        "pass_rate": 0.75,
+        "ci95": [
+          0.531,
+          0.888
+        ],
+        "answerable_acc": 0.667,
+        "refusal_acc": 1.0,
+        "groundedness": 0.8,
+        "citation_acc": 0.857,
+        "citations_repaired_rate": 0.05,
+        "contract_rate": 0.95,
+        "contested": 4,
+        "avg_latency_s": 6.95,
+        "by_type": {
+          "adversarial": "2/2",
+          "ambiguous": "3/3",
+          "answerable": "7/9",
+          "multi_doc": "0/3",
+          "out_of_scope": "3/3"
+        }
+      }
+    },
+    {
+      "stage": "1: accepted",
+      "split": "dev",
+      "summary": {
+        "n": 20,
+        "passed": 16,
+        "pass_rate": 0.8,
+        "ci95": [
+          0.584,
+          0.919
+        ],
+        "answerable_acc": 0.733,
+        "refusal_acc": 1.0,
+        "groundedness": 0.8,
+        "citation_acc": 0.867,
+        "citations_repaired_rate": 0.05,
+        "contract_rate": 0.85,
+        "contested": 6,
+        "avg_latency_s": 6.98,
+        "by_type": {
+          "adversarial": "2/2",
+          "ambiguous": "3/3",
+          "answerable": "8/9",
+          "multi_doc": "0/3",
+          "out_of_scope": "3/3"
+        }
+      }
+    },
+    {
+      "stage": "2: rolled",
+      "split": "dev",
+      "summary": {
+        "n": 20,
+        "passed": 16,
+        "pass_rate": 0.8,
+        "ci95": [
+          0.584,
+          0.919
+        ],
+        "answerable_acc": 0.733,
+        "refusal_acc": 1.0,
+        "groundedness": 0.867,
+        "citation_acc": 0.8,
+        "citations_repaired_rate": 0.0,
+        "contract_rate": 0.85,
+        "contested": 5,
+        "avg_latency_s": 7.51,
+        "by_type": {
+          "adversarial": "2/2",
+          "ambiguous": "3/3",
+          "answerable": "8/9",
+          "multi_doc": "0/3",
+          "out_of_scope": "3/3"
+        }
+      }
+    },
+    {
+      "stage": "initial",
+      "split": "holdout",
+      "summary": {
+        "n": 9,
+        "passed": 5,
+        "pass_rate": 0.556,
+        "ci95": [
+          0.267,
+          0.811
+        ],
+        "answerable_acc": 0.667,
+        "refusal_acc": 0.333,
+        "groundedness": 0.833,
+        "citation_acc": 0.833,
+        "citations_repaired_rate": 0.0,
+        "contract_rate": 1.0,
+        "contested": 1,
+        "avg_latency_s": 6.8,
+        "by_type": {
+          "adversarial": "0/1",
+          "ambiguous": "0/1",
+          "answerable": "4/4",
+          "multi_doc": "0/1",
+          "out_of_scope": "1/2"
+        }
+      }
+    },
+    {
+      "stage": "final",
+      "split": "holdout",
+      "summary": {
+        "n": 9,
+        "passed": 6,
+        "pass_rate": 0.667,
+        "ci95": [
+          0.354,
+          0.879
+        ],
+        "answerable_acc": 0.667,
+        "refusal_acc": 0.667,
+        "groundedness": 1.0,
+        "citation_acc": 0.8,
+        "citations_repaired_rate": 0.111,
+        "contract_rate": 0.889,
+        "contested": 1,
+        "avg_latency_s": 5.57,
+        "by_type": {
+          "adversarial": "0/1",
+          "ambiguous": "0/1",
+          "answerable": "4/4",
+          "multi_doc": "0/1",
+          "out_of_scope": "2/2"
+        }
+      }
+    },
+    {
+      "stage": "final",
+      "split": "all",
+      "summary": {
+        "n": 29,
+        "passed": 22,
+        "pass_rate": 0.759,
+        "ci95": [
+          0.579,
+          0.878
+        ],
+        "answerable_acc": 0.714,
+        "refusal_acc": 0.875,
+        "groundedness": 0.857,
+        "citation_acc": 0.85,
+        "citations_repaired_rate": 0.069,
+        "contract_rate": 0.862,
+        "contested": 7,
+        "avg_latency_s": 6.54,
+        "by_type": {
+          "adversarial": "2/3",
+          "ambiguous": "3/4",
+          "answerable": "12/13",
+          "multi_doc": "0/4",
+          "out_of_scope": "5/5"
+        }
+      }
+    }
+  ]
+}

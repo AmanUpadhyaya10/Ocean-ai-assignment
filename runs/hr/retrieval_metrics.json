@@ -1,0 +1,14 @@
+{
+  "n": 14,
+  "mrr": 1.0,
+  "fact_recall@1": 0.921,
+  "fact_recall@3": 1.0,
+  "fact_recall@5": 1.0,
+  "all_facts@3": 1.0,
+  "by_type": {
+    "ambiguous": 1.0,
+    "answerable": 1.0,
+    "multi_doc": 1.0
+  },
+  "misses": []
+}

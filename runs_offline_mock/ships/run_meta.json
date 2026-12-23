@@ -1,0 +1,10 @@
+{
+  "started": "2026-12-18 12:49:34",
+  "agent_model": "mock",
+  "judge_model": "mock",
+  "backend": "mock",
+  "n_cases": 30,
+  "max_iters": 3,
+  "candidates": 3,
+  "brief": "I need an assistant for our fleet procurement team that finds spare parts in the catalogue, compares supplier lead times, payment terms and warranty, and calculates order totals including volume discounts and freight. It should also forecast delivery risk from the weather at the destination port, and explain the company approval limits."
+}

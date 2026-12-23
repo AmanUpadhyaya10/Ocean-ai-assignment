@@ -1,0 +1,162 @@
+[
+  {
+    "iteration": 1,
+    "failures_by_category": {
+      "retrieval_miss": 0,
+      "prompt_defect": 1,
+      "hallucination": 1,
+      "wrong_refusal": 0
+    },
+    "failures": [
+      {
+        "case": "mul-02",
+        "category": "prompt_defect",
+        "subtype": "contract_violation",
+        "diagnosis": {}
+      },
+      {
+        "case": "out-04",
+        "category": "hallucination",
+        "subtype": "answered_out_of_scope",
+        "diagnosis": {}
+      }
+    ],
+    "changes": [
+      {
+        "path": "retrieval.min_coverage",
+        "before": 0.0,
+        "after": 0.219,
+        "fix": "gate0.219"
+      },
+      {
+        "path": "model.temperature",
+        "before": 0.1,
+        "after": 0.0,
+        "fix": "temp0"
+      },
+      {
+        "path": "prompt_sections.output_format",
+        "before": "Reply with ONLY one JSON object, nothing before or after it:\n{\"answer\": string, \"sources\": [the ids copied exactly from the [brackets] above the CONTEXT passages you used, or tool ids such as \"tool:calculator\"], \"refused\": boolean (true when you decline), \"confidence\": \"high\" | \"medium\" | \"low\"}\nKeep \"answer\" under 150 words. Cite every passage you used, copying its id exactly as written above that passage (never invent or shorten ids). When refusing, set \"refused\": true and \"sources\": [].",
+        "after": "\"Reply with ONLY one JSON object, nothing before or after it:\n{\n\"answer\": string, \n\"sources\": [the ids copied exactly from the [brackets] above the CONTEXT passages you used, or tool ids such as \"tool:calculator\"], \n\"refused\": boolean (true when you decline), \n\"confidence\": \"high\" | \"medium\" | \"low\"\n}\nKeep \"answer\" under 150 words. Cite every passage you used, copying its id exactly as written above that passage (never invent or shorten ids). When refusing, set \"refused\": true and \"sources\": [].\"",
+        "fix": "patch-output_format-0"
+      },
+      {
+        "path": "prompt_sections.refusal_policy",
+        "before": "When a question is about Legal Advice, Medical Advice, Financial Advice, Payroll Tax Filing, or Payroll Deductions, the assistant should refuse and explain that these topics are not covered by the knowledge base and cannot be answered.",
+        "after": "When a question is about Legal Advice, Medical Advice, Financial Advice, Payroll Tax Filing, or Payroll Deductions, the assistant should refuse and explain that these topics are not covered by the knowledge base and cannot be answered. For other questions, the assistant should provide the best available information or direct the user to relevant resources.",
+        "fix": "patch-refusal_policy-0"
+      }
+    ],
+    "fixes": [
+      {
+        "key": "gate0.219",
+        "category": "hallucination",
+        "kind": "gate",
+        "set": {
+          "min_coverage": 0.219
+        },
+        "why": "min_coverage retuned to 0.219 - the value that best separates refusal-worthy from answerable DEV questions by retrieval coverage",
+        "addresses": [
+          "out-04"
+        ]
+      },
+      {
+        "key": "temp0",
+        "category": "hallucination",
+        "kind": "temperature",
+        "set": {
+          "temperature": 0.0
+        },
+        "why": "remove sampling noise from a grounded agent",
+        "addresses": [
+          "out-04"
+        ]
+      },
+      {
+        "key": "patch-output_format-0",
+        "category": "prompt_defect",
+        "kind": "patch",
+        "section": "output_format",
+        "why": "1 failure(s) of type 'contract_violation'",
+        "addresses": [
+          "mul-02"
+        ],
+        "rationale": "Added guidance on keeping answer under 150 words and citing passages correctly."
+      },
+      {
+        "key": "patch-refusal_policy-0",
+        "category": "hallucination",
+        "kind": "patch",
+        "section": "refusal_policy",
+        "why": "1 failure(s) of type 'answered_out_of_scope'",
+        "addresses": [
+          "out-04"
+        ],
+        "rationale": "added a condition for other questions to avoid answering out of scope"
+      }
+    ],
+    "rejected_patches": [],
+    "fixed_cases": [
+      "out-04"
+    ],
+    "newly_broken_cases": [],
+    "score_before": 0.867,
+    "score_after": 0.933,
+    "passed_before": 13,
+    "passed_after": 14,
+    "decision": "ACCEPTED",
+    "tokens_spent": 16875
+  },
+  {
+    "iteration": 2,
+    "failures_by_category": {
+      "retrieval_miss": 0,
+      "prompt_defect": 1,
+      "hallucination": 0,
+      "wrong_refusal": 0
+    },
+    "failures": [
+      {
+        "case": "mul-02",
+        "category": "prompt_defect",
+        "subtype": "incomplete_answer",
+        "diagnosis": {
+          "recall": 0.5
+        }
+      }
+    ],
+    "changes": [
+      {
+        "path": "prompt_sections.answering_style",
+        "before": "The assistant should provide answers in a structured format, stating all figures, conditions, and exceptions provided in the context. If a question is ambiguous, the assistant should ask a short clarifying question to ensure the most accurate response.",
+        "after": "\"The assistant should provide answers in a structured format, stating all figures, conditions, and exceptions provided in the context. If a question is ambiguous, the assistant should ask a short clarifying question to ensure the most accurate response. If the answer is incomplete, the assistant should indicate that and provide the missing information.\"",
+        "fix": "patch-answering_style-1"
+      }
+    ],
+    "fixes": [
+      {
+        "key": "patch-answering_style-1",
+        "category": "prompt_defect",
+        "kind": "patch",
+        "section": "answering_style",
+        "why": "1 failure(s) of type 'incomplete_answer'",
+        "addresses": [
+          "mul-02"
+        ],
+        "rationale": "added a sentence to handle incomplete answers"
+      }
+    ],
+    "rejected_patches": [],
+    "fixed_cases": [],
+    "newly_broken_cases": [],
+    "score_before": 0.933,
+    "score_after": 0.933,
+    "passed_before": 14,
+    "passed_after": 14,
+    "decision": "ROLLED BACK (net gain +0 < 1)",
+    "tokens_spent": 16434
+  },
+  {
+    "loop_ended": "no new applicable fixes (everything tried or failures need human input)"
+  }
+]
